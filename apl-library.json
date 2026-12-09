@@ -1,20 +1,20 @@
 {
-  "name": "pandas_flavor",
-  "package": "pandas-flavor",
-  "version": "1.0.0",
-  "title": "مكتبة pandas_flavor — مكتبة pandas_flavor للغة APL للغة APL",
-  "description": "مكتبة pandas_flavor للغة APL. كلمات عربية للغة APL تلف حزمة pandas_flavor.",
-  "entry": "pandas_flavor_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pandas-flavor"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pandas_flavor"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pandas_flavor"
+ "name": "pandas_flavor",
+ "package": "pandas-flavor",
+ "version": "1.0.0",
+ "title": "مكتبة pandas_flavor للغة APL",
+ "description": "مكتبة pandas_flavor للغة APL. كلمات عربية للغة APL تلف حزمة pandas_flavor.",
+ "entry": "pandas_flavor_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pandas-flavor"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pandas_flavor"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pandas_flavor"
 }
