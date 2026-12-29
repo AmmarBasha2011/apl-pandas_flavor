@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pandas_flavor للغة APL
 
 مكتبة pandas_flavor للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pandas_flavor`.
